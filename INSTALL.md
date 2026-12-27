@@ -16,3 +16,11 @@ Use these steps only when the user requests installation. Merely reading this re
 按工具支持的方式安装。Codex 全局规则使用 CODEX_HOME 下的 AGENTS.md，默认路径为 ~/.codex/AGENTS.md，项目规则使用项目根目录的 AGENTS.md。检查覆盖文件与已有规则，遇到冲突、版本差异或长度限制先征求意见。已有相同规则则跳过。修改文件前在版本控制范围外私下备份，保留原内容，仅追加所选正文。不得上传本地配置。
 
 回读验证语言偏好、八章正文、原有内容和重复项。说明实际写入位置、版本及备份。新会话中验证是否加载，无法验证时如实说明。无写入能力时提供手动复制方式。仅在用户要求卸载时移除新增部分，保留后续修改。
+
+## Download fallback · 下载备用方式
+
+If a raw link fails, use the GitHub Contents API for the same release. Decode the JSON content field from Base64 as UTF-8. Verify the eight sections before installation.
+
+直链不可用时，读取同一版本的 GitHub API，将 JSON 中的 content 字段按 Base64 解码为 UTF-8 文本，核对八章后再安装。
+
+[中文 API](https://api.github.com/repos/hbht-world/ai-collaboration-rules/contents/rules/zh-CN.md?ref=v3.1.0) · [English API](https://api.github.com/repos/hbht-world/ai-collaboration-rules/contents/rules/en.md?ref=v3.1.0)
